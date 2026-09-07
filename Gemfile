@@ -27,4 +27,4 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "image_processing", "~> 1.14"
+gem "image_processing", "~> 2.1"
